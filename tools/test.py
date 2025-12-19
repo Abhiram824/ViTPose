@@ -175,9 +175,9 @@ def main():
             print(f'\nwriting results to {args.out}')
             mmcv.dump(outputs, args.out)
 
-        results = dataset.evaluate(outputs, cfg.work_dir, **eval_config)
-        for k, v in sorted(results.items()):
-            print(f'{k}: {v}')
+        # results = dataset.evaluate(outputs, cfg.work_dir, **eval_config)
+        # for k, v in sorted(results.items()):
+        #     print(f'{k}: {v}')
 
 
 if __name__ == '__main__':
