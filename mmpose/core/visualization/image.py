@@ -17,10 +17,10 @@ except (ImportError, ModuleNotFoundError):
     has_trimesh = False
 
 try:
-    os.environ['PYOPENGL_PLATFORM'] = 'osmesa'
+    os.environ.setdefault('PYOPENGL_PLATFORM', 'egl')
     import pyrender
     has_pyrender = True
-except (ImportError, ModuleNotFoundError):
+except (ImportError, ModuleNotFoundError, AttributeError):
     has_pyrender = False
 
 
